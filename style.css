@@ -13,14 +13,14 @@ button {
   border: none;
   border-radius: 15px;
   font-size: 18px;
-  transition:0.9s
+  transition:0.9s;
 }
 
-button: hover{
+button:hover{
  background-color: yellow;
- color:black
+ color:black;
  padding: 12px 12px;
-  margin:15px 15px
-  border-shadow: 12px 12px 15px;
-  transform:scale(1.1)
-  
+  margin:15px 15px;
+  box-shadow: 12px 12px 15px black;
+  transform:scale(1.1);
+}  
