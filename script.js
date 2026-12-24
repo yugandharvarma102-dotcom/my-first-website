@@ -1,3 +1,3 @@
 function start() {
-  alert("Start ayipoyindi!");
+  document.getElementById("message").textContent = "Nenu start chesanu!";
 }
