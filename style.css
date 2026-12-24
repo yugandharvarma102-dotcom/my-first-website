@@ -7,10 +7,20 @@ body {
 }
 
 button {
-  background-color: yellow;
-  color: black;
+  background-color: green;
+  color: White;
   padding: 15px 30px;
   border: none;
-  border-radius: 10px;
+  border-radius: 15px;
   font-size: 18px;
+  transition:0.9s
 }
+
+button: hover{
+ background-color: yellow;
+ color:black
+ padding: 12px 12px;
+  margin:15px 15px
+  border-shadow: 12px 12px 15px;
+  transform:scale(1.1)
+  
