@@ -1,3 +1,6 @@
+let count = 0;
+
 function start() {
-  document.getElementById("message").textContent = "Nenu start chesanu!";
+  count = count + 1;
+  document.getElementById("message").textContent = "Nenu " + count + " saarlu nokkanu!";
 }
